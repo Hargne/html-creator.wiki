@@ -6,13 +6,11 @@
 
 
 ### HTML From Boilerplate
-To save time from adding HEAD and BODY tags, you can use the method `document.withBoilerplate()` to automatically setup the basic content. You may pass the content to be inserted within the BODY tag as the method parameter, or choose to call `document.setContent()` afterwards.
+To save time from adding HEAD and BODY tags, you can use the method `withBoilerplate()` to automatically setup the basic content. You may pass the content to be inserted within the BODY tag as the method parameter, or choose to call `document.setContent()` afterwards.
 
 ```Javascript
 var htmlCreator = require('html-creator');
-var html = new htmlCreator();
-
-html.document.withBoilerplate([{ type: 'div', content: 'I am in a boilerplate!' }]);
+var html = new htmlCreator().withBoilerplate([{ type: 'div', content: 'I am in a boilerplate!' }]);
 
 console.log(html.renderHTML());
 
