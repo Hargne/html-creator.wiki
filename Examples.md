@@ -1,5 +1,23 @@
 ## Examples
+* [HTML From Boilerplate](#html-from-boilerplate)
 * [Dynamically Add Content](#dynamically-add-content)
+
+***
+
+
+### HTML From Boilerplate
+To save time from adding HEAD and BODY tags, you can use the method `document.withBoilerplate()` to automatically setup the basic content. You may pass the content to be inserted within the BODY tag as the method parameter, or choose to call `document.setContent()` afterwards.
+
+```Javascript
+var htmlCreator = require('html-creator');
+var html = new htmlCreator();
+
+html.document.withBoilerplate([{ type: 'div', content: 'I am in a boilerplate!' }]);
+
+console.log(html.renderHTML());
+
+// <!DOCTYPE html><html><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /></head><body><div>I am in a boilerplate!</div></body></html>
+```
 
 ***
 
