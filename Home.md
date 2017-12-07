@@ -3,5 +3,6 @@ The HTML-Creator is a plugin that was written to simplify and make HTML generati
 Within this Wiki you can read more about the plugin, look at examples and tips & tricks.
 
 ## Links
+* [Methods](methods)
 * [Examples](examples)
 * [New Features](https://github.com/Hargne/html-creator/projects/1)
