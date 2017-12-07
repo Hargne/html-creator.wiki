@@ -4,3 +4,4 @@ Within this Wiki you can read more about the plugin, look at examples and tips &
 
 ## Links
 [Examples](examples)
+[New Features](https://github.com/Hargne/html-creator/projects/1)
