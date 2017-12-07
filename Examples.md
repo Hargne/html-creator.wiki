@@ -10,7 +10,9 @@ To save time from adding HEAD and BODY tags, you can use the method `withBoilerp
 
 ```Javascript
 var htmlCreator = require('html-creator');
-var html = new htmlCreator().withBoilerplate([{ type: 'div', content: 'I am in a boilerplate!' }]);
+var html = new htmlCreator().withBoilerplate([
+	{ type: 'div', content: 'I am in a boilerplate!' }
+]);
 
 console.log(html.renderHTML());
 
