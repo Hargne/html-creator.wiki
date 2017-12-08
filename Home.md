@@ -1,5 +1,4 @@
-# Introduction
-The HTML-Creator is a plugin that was written to simplify and make HTML generation more dynamically with NodeJS.
+**HTML-Creator** is a plugin that was written to simplify and make HTML generation more dynamically with _NodeJS_.
 Within this Wiki you can read more about the plugin, look at examples and tips & tricks.
 
 ## Guides
@@ -7,8 +6,10 @@ Within this Wiki you can read more about the plugin, look at examples and tips &
 * [Methods](methods)
 * [Examples](examples)
 
-## Development
+# Plugin Development
 [New Features](https://github.com/Hargne/html-creator/projects/1) | [Bugs](https://github.com/Hargne/html-creator/projects/2)
 
 ### Want to contribute?
-If you find that something is missing from this plugin or perhaps is not working as intended, feel free to issue a pull request with suggested changes!
+Do you believe that something is missing from this plugin or perhaps is not working as intended? Awesome-pants! Help is always appreciated.
+
+Just be sure to read through the [Contributing Guidelines](contributing) (and remember to have a jolly good time).
