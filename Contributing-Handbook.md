@@ -1,4 +1,5 @@
 So you want to contribute to the project? **How lovely!**
+
 Here are a few things to keep in mind when working with the project:
 
 ## Eslint
@@ -13,3 +14,6 @@ All functionality should have it's use-cases somewhat thoroughly tested (best se
 
 ## Pull Requests
 When you are done with your contribution, issue a pull request. The project maintainers will have a look at it as soon as possible!
+
+## Have fun 🎺 
+This is the most important thing
