@@ -35,3 +35,18 @@ console.log(html.renderHTML());
 
 // <!DOCTYPE html><body>Added content!</body></html>
 ```
+
+```Javascript
+var htmlCreator = require('html-creator');
+var html = new htmlCreator();
+
+html.setContent([{ type: 'body' }]);
+html.document.addElementToType('body', {
+	type: 'div',
+	content: 'Magic!',
+}).content = 'Added content!';
+
+console.log(html.renderHTML());
+
+// <!DOCTYPE html><body><div>Magic!</div></body></html>
+```
