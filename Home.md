@@ -1,7 +1,7 @@
 **HTML-Creator** is a plugin that was written to simplify and make HTML generation more dynamically with _NodeJS_.
 Within this Wiki you can read more about the plugin, look at examples and tips & tricks.
 
-## Guides
+## 📖  Guides
 * [Installation & Usage](Installation-&-Usage)
 * [Methods](methods)
 * [Examples](examples)
