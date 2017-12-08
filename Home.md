@@ -12,4 +12,4 @@ Within this Wiki you can read more about the plugin, look at examples and tips &
 ### Want to contribute?
 Do you believe that something is missing from this plugin or perhaps is not working as intended? Awesome-pants! Help is always appreciated.
 
-Just be sure to read through the [Contributing Guidelines](Contributing-Handbook) (and remember to have a jolly good time).
+Just be sure to read through the [Contributing Handbook](Contributing-Handbook) (and remember to have a jolly good time).
