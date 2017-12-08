@@ -1,3 +1,19 @@
+# Table of Content
+* [renderHTML](#renderhtml)
+* [renderHTMLToFile](#renderhtmltofile)
+* [withBoilerplate](#withboilerplatecontent)
+* [document.findElementByType](#documentfindelementbytypetype)
+* [document.findElementByClassName](#documentfindelementbyclassnameclass)
+* [document.findElementById](#documentfindelementbyidid)
+* [document.setTitle](#documentsettitletitle)
+* [document.addElementToType](#documentaddelementtotypetype-elementdata)
+* [document.addElementToClass](#documentaddelementtoclassclassname-elementdata)
+* [document.addElementToId](#documentaddelementtoidid-elementdata)
+* [document.addElement](#documentaddelementelementdata)
+* [document.addElementToTarget](#documentaddelementtotargetelementdata-target)
+
+***
+
 ### renderHTML()
 `Returns: STRING`
 
@@ -76,7 +92,7 @@ console.log(html.document.findElementByType('div'));
 Searches the content for element objects of a given class name and returns the results. This is useful for manipulating data after defining the initial content structure.
 If there are several matches, an array of all the matches will be returned (Returns _null_ if there are no matches)
 
-_For examples of responses see **document.findElementByType(string)**_
+_For examples of responses see **[document.findElementByType](#documentfindelementbytypetype)**_
 
 ### document.findElementById(id)
 | Param  		| Type                	| Description  |
@@ -88,7 +104,7 @@ _For examples of responses see **document.findElementByType(string)**_
 Searches the content for element objects of a given ID and returns the results. This is useful for manipulating data after defining the initial content structure.
 If there are several matches, an array of all the matches will be returned (Returns _null_ if there are no matches)
 
-_For examples of responses see **document.findElementByType(string)**_
+_For examples of responses see **[document.findElementByType](#documentfindelementbytypetype)**_
 
 ### document.setTitle(title)
 | Param  		| Type                	| Description  |
