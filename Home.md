@@ -14,5 +14,5 @@ Do you believe that something is missing from this plugin or perhaps is not work
 Just be sure to read through the [Contributing Handbook](Contributing-Handbook) (and remember to have a jolly good time).
 
 ### Project Boards
-* [New Features](https://github.com/Hargne/html-creator/projects/1)
-* [Bugs](https://github.com/Hargne/html-creator/projects/2)
+* [New Features](https://github.com/Hargne/jest-html-reporter/projects/2)
+* [Bugs](https://github.com/Hargne/jest-html-reporter/projects/1)
