@@ -26,9 +26,9 @@ Renders the HTML to a given destination file.
 
 #### Example
 ```Javascript
-var path = require('path');
-var htmlCreator = require('html-creator');
-var html = new htmlCreator();
+const path = require('path');
+const htmlCreator = require('html-creator');
+const html = new htmlCreator();
 
 html.renderHTMLToFile(path.join(process.cwd(), 'index.html'));
 ```
@@ -42,7 +42,7 @@ Sets the content to a generic boilerplate for easier setup. If content is passed
 
 **Example:**
 ```Javascript
-var html = new htmlCreator().withBoilerplate([{ type: 'div', content: 'hello there' }]);
+const html = new htmlCreator().withBoilerplate([{ type: 'div', content: 'hello there' }]);
 
 console.log(html.renderHTML());
 
@@ -61,8 +61,9 @@ If there are several matches, an array of all the matches will be returned (Retu
 
 #### Example 1 - Single Match
 ```Javascript
-var htmlCreator = require('html-creator');
-var html = new htmlCreator([{ type: 'body' }]);
+const htmlCreator = require('html-creator');
+
+const html = new htmlCreator([{ type: 'body' }]);
 
 console.log(html.document.findElementByType('body'));
 
@@ -71,8 +72,9 @@ console.log(html.document.findElementByType('body'));
 
 #### Example 2 - Multiple matches
 ```Javascript
-var htmlCreator = require('html-creator');
-var html = new htmlCreator([
+const htmlCreator = require('html-creator');
+
+const html = new htmlCreator([
 	{ type: 'div', content: 'first div' },
 	{ type: 'div', content: 'second div' },
 ]);
@@ -126,9 +128,9 @@ Adds one or several elements to the specified HTML type. The element data will b
 
 #### Example
 ```Javascript
-var htmlCreator = require('html-creator');
-var html = new htmlCreator([{ type: 'body' }]);
+const htmlCreator = require('html-creator');
 
+const html = new htmlCreator([{ type: 'body' }]);
 html.addElementToType('body', { type: 'div', content: 'Hooray' });
 
 console.log(html.renderHTML());
@@ -147,12 +149,12 @@ Adds one or several elements to the specified class. The element data will be ad
 
 #### Example
 ```Javascript
-var htmlCreator = require('html-creator');
-var html = new htmlCreator([{
+const htmlCreator = require('html-creator');
+
+const html = new htmlCreator([{
 	type: 'body',
 	content: [{ type: 'div', attributes: { class: 'button' }, content: 'Hello there' }],
 }]);
-
 html.addElementToClass('button', { type: 'div', content: 'Hooray' });
 
 console.log(html.renderHTML());
@@ -171,12 +173,12 @@ Adds one or several elements to the element with the given ID.
 
 #### Example
 ```Javascript
-var htmlCreator = require('html-creator');
-var html = new htmlCreator([{
+const htmlCreator = require('html-creator');
+
+const html = new htmlCreator([{
 	type: 'body',
 	content: [{ type: 'div', attributes: { id: 'header' } }],
 }]);
-
 html.addElementToId('header', { type: 'div', content: 'Wow' });
 
 console.log(html.renderHTML());
@@ -194,8 +196,9 @@ Adds an element directly to the bottom of the content.
 
 #### Example
 ```Javascript
-var htmlCreator = require('html-creator');
-var html = new htmlCreator()
+const htmlCreator = require('html-creator');
+
+const html = new htmlCreator()
 	.addElement({ type: 'head' })
 	.addElement({ type: 'body' });
 
@@ -215,14 +218,14 @@ Adds an element to the content of a specified target. If you specify a target cl
 
 #### Example
 ```Javascript
-var htmlCreator = require('html-creator');
-var html = new htmlCreator([
+const htmlCreator = require('html-creator');
+
+const html = new htmlCreator([
 	{
 		type: 'body',
 		content: [{ type: 'div', attributes: { id: 'anID' }, content: 'hello there' }],
 	},
 ]);
-
 html.addElementToTarget({ type: 'span', content: 'Yay!' }, { id: 'anID' });
 
 console.log(html.renderHTML());
