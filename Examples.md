@@ -9,8 +9,9 @@
 To save time from adding HEAD and BODY tags, you can use the method `withBoilerplate()` to automatically setup the basic content. You may pass the content to be inserted within the BODY tag as the method parameter, or choose to call `document.setContent()` afterwards.
 
 ```Javascript
-var htmlCreator = require('html-creator');
-var html = new htmlCreator().withBoilerplate([
+const htmlCreator = require('html-creator');
+
+const html = new htmlCreator().withBoilerplate([
 	{ type: 'div', content: 'I am in a boilerplate!' }
 ]);
 
@@ -25,9 +26,9 @@ console.log(html.renderHTML());
 It is possible to define or change the content of the document after the html-creator class has been created:
 
 ```Javascript
-var htmlCreator = require('html-creator');
-var html = new htmlCreator();
+const htmlCreator = require('html-creator');
 
+const html = new htmlCreator();
 html.setContent([{ type: 'body' }]);
 html.document.findElementByType('body').content = 'Added content!';
 
@@ -37,9 +38,9 @@ console.log(html.renderHTML());
 ```
 
 ```Javascript
-var htmlCreator = require('html-creator');
-var html = new htmlCreator();
+const htmlCreator = require('html-creator');
 
+const html = new htmlCreator();
 html.setContent([{ type: 'body' }]);
 html.document.addElementToType('body', {
 	type: 'div',
