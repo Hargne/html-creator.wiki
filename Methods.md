@@ -14,7 +14,11 @@
 
 ***
 
-### renderHTML()
+### renderHTML(config)
+| Param  		| Type                	| Description  |
+| ------ 		| ------------------- 	| ------------ |
+| config  		| `object` | ``` { excludeHTML?: boolean; } ``` |
+
 `Returns: STRING`
 
 Returns the rendered HTML output as a string.
