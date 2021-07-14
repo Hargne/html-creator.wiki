@@ -40,18 +40,18 @@ This will result with the following:
 ```HTML
 <!DOCTYPE html>
 <html>
-	<head>
-		<title>Generated HTML</title>
-	</head>
-	<body style="padding: 1rem">
-		<div>
-			<span class="button">A Button Span Deluxe</span>
-			<a href="/path-to-infinity" target="_blank">Click here</a>
-		</div>
-		<table>
-			<td>I am in a table!</td>
-		</table>
-	</body>
+  <head>
+    <title>Generated HTML</title>
+  </head>
+  <body style="padding: 1rem">
+    <div>
+      <span class="button">A Button Span Deluxe</span>
+      <a href="/path-to-infinity" target="_blank">Click here</a>
+    </div>
+    <table>
+      <td>I am in a table!</td>
+    </table>
+  </body>
 </html>
 ```
 
