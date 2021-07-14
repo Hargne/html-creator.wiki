@@ -43,8 +43,8 @@ const htmlCreator = require('html-creator');
 const html = new htmlCreator();
 html.setContent([{ type: 'body' }]);
 html.document.addElementToType('body', {
-	type: 'div',
-	content: 'Magic!',
+  type: 'div',
+  content: 'Magic!',
 }).content = 'Added content!';
 
 console.log(html.renderHTML());
