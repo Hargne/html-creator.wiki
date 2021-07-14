@@ -7,29 +7,29 @@ npm install html-creator
 ```Javascript
 const htmlCreator = require('html-creator');
 const html = new htmlCreator([
-	{ type: 'head', content: [{ type: 'title', content: 'Generated HTML' }] },
-	{
-		type: 'body',
-		attributes: { style: 'padding: 1rem' },
-		content: [
-			{
-				type: 'div',
-				content: [
-					{
-						type: 'span',
-						content: 'A Button Span Deluxe',
-						attributes: { className: 'button' },
-					},
-					{
-						type: 'a',
-						content: 'Click here',
-						attributes: { href: '/path-to-infinity', target: '_blank' },
-					},
-				],
-			},
-			{ type: 'table', content: [{ type: 'td', content: 'I am in a table!' }] },
-		],
-	},
+  { type: 'head', content: [{ type: 'title', content: 'Generated HTML' }] },
+  {
+    type: 'body',
+    attributes: { style: 'padding: 1rem' },
+    content: [
+      {
+        type: 'div',
+        content: [
+          {
+            type: 'span',
+            content: 'A Button Span Deluxe',
+            attributes: { className: 'button' },
+          },
+          {
+            type: 'a',
+            content: 'Click here',
+            attributes: { href: '/path-to-infinity', target: '_blank' },
+          },
+        ],
+      },
+      { type: 'table', content: [{ type: 'td', content: 'I am in a table!' }] },
+    ],
+  },
 ]);
 
 html.renderHTML();
