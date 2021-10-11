@@ -23,7 +23,7 @@
 
 Returns the rendered HTML output as a string.
 
-### renderHTMLToFile(path: string, config: { excludeHTML?: boolean; htmlTagAttributes?: { [key: string]: string } })
+### renderHTMLToFile(path, config?)
 `Returns: PROMISE`
 
 Renders the HTML to a given destination file.
