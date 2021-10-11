@@ -3,7 +3,7 @@ Within this Wiki you can read more about the plugin, look at examples and tips &
 
 ## 📖  Guides
 * [Installation & Usage](Installation-&-Usage)
-* [Methods](methods)
+* [API](API-(v0.5))
 * [Examples](examples)
 
 ## Plugin Development
