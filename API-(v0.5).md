@@ -1,3 +1,5 @@
+## ⚠️ This page is deprecated as of v0.6.0
+
 # Table of Content
 * [renderHTML](#renderhtml)
 * [renderHTMLToFile](#renderhtmltofile)
