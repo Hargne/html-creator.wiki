@@ -34,7 +34,15 @@ const path = require('path');
 const htmlCreator = require('html-creator');
 const html = new htmlCreator();
 
-html.renderHTMLToFile(path.join(process.cwd(), 'index.html'), { htmlTagAttributes: { lang: "EN" } });
+html.renderHTMLToFile(
+  path.join(process.cwd(), 'index.html'),
+  {
+    htmlTagAttributes:
+    {
+      lang: "EN",
+    }
+  }
+);
 ```
 
 ### withBoilerplate()
