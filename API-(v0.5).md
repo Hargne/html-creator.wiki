@@ -1,4 +1,5 @@
 ### ⚠️ This page is deprecated as of v0.6.0
+[Current API](API)
 
 # Table of Content
 * [renderHTML](#renderhtml)
