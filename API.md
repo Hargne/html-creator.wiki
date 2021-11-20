@@ -17,7 +17,7 @@
 ### renderHTML(config)
 | Param  		| Type                	| Description  |
 | ------ 		| ------------------- 	| ------------ |
-| config  		| `object` | ``` { excludeHTML?: boolean; htmlTagAttributes?: { [key: string]: string } } ``` |
+| config  		| `object` | ``` { excludeHTML?: boolean; htmlTagAttributes?: { [key: string]: string }; disablePrettier?: boolean; } ``` |
 
 `Returns: STRING`
 
