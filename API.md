@@ -211,5 +211,5 @@ html.addElementToTarget({ type: 'span', content: 'Yay!' }, { id: 'anID' });
 
 console.log(html.renderHTML());
 
-// <!DOCTYPE html><body><div id="anId">Hello there<span>yay</span></div></body></html>
+// <!DOCTYPE html><body><div id="anId">Hello there<span>Yay!</span></div></body></html>
 ````
